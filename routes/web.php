@@ -20,3 +20,7 @@ Route::get('/', [PageController::class, 'home'])->name('homepage');
 Route::resource('/page', PageController::class)->only(['show']);
 
 Route::resource('/product', ProductController::class)->only(['show']);
+
+Route::get('/product/{product:slug}', [ProductController::class, 'show'])->name('product.show');
+
+Route::post('/product/emailPreview', [ProductController::class, 'emailPreview'])->name('product.emailPreview');

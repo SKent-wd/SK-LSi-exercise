@@ -1,0 +1,25 @@
+img.productIcon {
+    border: 2px solid #a20060;
+    border-radius: 8px;
+}
+
+form.productEnquiry input, textarea{
+    margin: 10px 0;
+    padding: 5px;
+    width: 95%;
+    border: 2px solid #ec008c;
+    border-radius: 8px;
+}
+
+form.productEnquiry input:hover, textarea:hover {
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.5);
+}
+
+form.productEnquiry input:focus, textarea:focus {
+    background-color: #ffffe0;
+}
+
+.required {
+    color: #ff0000;
+    font-weight: bold;
+}
